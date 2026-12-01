@@ -1,16 +1,25 @@
 {
   "schema_version": 1,
   "dataset_name": "LPU surveyed pedestrian route graph",
-  "source": "Coordinates and connections supplied by the project team in chat on 2026-11-12 and 2026-11-13",
+  "source": "Coordinates and connections supplied by the project team in chat on 2026-11-12 and 2026-11-13; additional points and connections supplied by the project team on 2026-11-17; J13-J14 connection supplied by the project team on 2026-11-20; additional locations and connections supplied by the project team on 2026-11-26; additional block and junction coordinates/connections supplied by the project team on 2026-11-26; additional Junctions 41-47, Block 28 back gate, SDMA, Blocks 36 and 37, and their connections supplied by the project owner on 2026-12-02; additional Junctions 48-61, hostel, food, sports locations, and their connections supplied by the project owner on 2026-12-02; J49-J60 bidirectional connection supplied by the project owner on 2026-12-02; Junctions 62, 62.1, 62.2 and 64-68, Boys Hostels 3-6, Blocks 55-57, and their paths supplied by the project owner on 2026-12-02; J61-J62 bidirectional connector supplied by the project owner on 2026-12-02",
   "status": "confirmed_project_route_data",
   "distance_method": "straight_line_haversine_estimate",
   "notes": [
     "The project team confirmed these are actual campus route points and that every listed path is open in both directions.",
     "As requested, each path segment is modeled as a straight line between its endpoint coordinates.",
-    "Wheelchair accessibility has not been confirmed; route edges are stored as not accessibility-verified.",
+    "On 2026-11-26, the project owner confirmed that all surveyed LPU path segments are wheelchair accessible. Segment accessibility flags reflect that confirmation; this is project-owner confirmation, not an independent accessibility audit.",
     "Block 8 (8A and 8B) shares the supplied entrance coordinate. DMS coordinates were converted to decimal degrees.",
-    "All 29 explicitly surveyed connections are bidirectional. J8 to J9 was explicitly supplied and is recorded as P-029.",
-    "Straight-line segment geometry and Haversine distances are estimates, not GPS-tracked pedestrian paths or measured walking distances."
+    "The original 29 explicitly surveyed connections are bidirectional; J8 to J9 is recorded as P-029. The 2026-11-17 extension adds 26 bidirectional segments P-030 through P-055.",
+    "Straight-line segment geometry and Haversine distances are estimates, not GPS-tracked pedestrian paths or measured walking distances.",
+    "The 2026-11-17 survey extension adds J13-J20.1 and named locations. New segment distances are straight-line Haversine estimates; paths are confirmed bidirectional but geometry is not GPS-tracked.",
+    "The project team confirmed the missing J13 to J14 connection on 2026-11-20. P-056 is bidirectional; its 35.2 m distance is a straight-line Haversine estimate, not a measured walking distance.",
+    "The 2026-11-26 survey extension adds Junctions 21.1 and 21-32, Blocks 18-21, LPU Law Gate, and LPU Helipad. It adds bidirectional segments P-057 through P-079. Straight-line Haversine distances are estimates, not measured walking distances.",
+    "The 2026-11-26 extension adds Junctions 33-40 and Blocks 32-34 with bidirectional segments P-080 through P-090. New distances are straight-line Haversine estimates, not measured walking distances.",
+    "The 2026-12-02 survey extension adds Junctions 41-47, the Block 28 back gate, SDMA, Blocks 36 and 37, and bidirectional segments P-091 through P-103. Distances and straight-line geometries are Haversine estimates, not measured walking distances or GPS tracks. Accessibility flags follow project-owner confirmation.",
+    "The 2026-12-02 survey extension adds Junctions 48-61, Apartment Food Court, GH-7, BH-1 and parking, Central Mess 1 and 2, LPU Swimming Pool and College Gym, XL Arena, and BH-2, with bidirectional segments P-116 through P-139. Distances and straight-line geometries are Haversine estimates, not measured walking distances or GPS tracks. Accessibility flags follow project-owner confirmation.",
+    "The 2026-12-02 survey update adds the bidirectional J49-J60 connection as P-140. Its 115.8 m Haversine distance is a straight-line estimate, not a measured walking distance or GPS track. Accessibility follows project-owner confirmation.",
+    "The 2026-12-02 survey extension adds Junctions 62, 62.1, 62.2, and 64-68, Boys Hostels 3-6, and Blocks 55-57, with bidirectional paths P-141 through P-154. Distances and straight-line geometry are Haversine estimates, not measured walking distances or GPS tracks. Accessibility flags follow project-owner confirmation.",
+    "On 2026-12-02, the project owner supplied the bidirectional J61-J62 connection as P-155 (74.0 m straight-line Haversine estimate). The J62 segment group is now connected to the existing graph. Accessibility flags follow project-owner confirmation."
   ],
   "nodes": [
     {
@@ -285,6 +294,1023 @@
         "latitude": 31.256142,
         "longitude": 75.706096
       }
+    },
+    {
+      "survey_id": "J-013",
+      "node_type": "junction",
+      "name": "Junction 13",
+      "coordinates": {
+        "latitude": 31.255656,
+        "longitude": 75.705906
+      }
+    },
+    {
+      "survey_id": "UNI-MALL",
+      "node_type": "building_entrance",
+      "name": "UniMall (LPU Mall)",
+      "coordinates": {
+        "latitude": 31.255737,
+        "longitude": 75.705621
+      },
+      "location_slug": "unimall",
+      "location_type": "service"
+    },
+    {
+      "survey_id": "DSW-BLOCK-13",
+      "node_type": "building_entrance",
+      "name": "DSW (Division of Student Welfare, Block 13)",
+      "coordinates": {
+        "latitude": 31.255279,
+        "longitude": 75.706087
+      },
+      "location_slug": "dsw-block-13",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "J-014",
+      "node_type": "junction",
+      "name": "Junction 14",
+      "coordinates": {
+        "latitude": 31.255397,
+        "longitude": 75.705693
+      }
+    },
+    {
+      "survey_id": "UNIPOLICE-GATE-2",
+      "node_type": "gate_entrance",
+      "name": "UniPolice Gate 2",
+      "coordinates": {
+        "latitude": 31.255397,
+        "longitude": 75.705334
+      },
+      "location_slug": "unipolice-gate-2",
+      "location_type": "gate"
+    },
+    {
+      "survey_id": "J-015",
+      "node_type": "junction",
+      "name": "Junction 15",
+      "coordinates": {
+        "latitude": 31.254956,
+        "longitude": 75.70546
+      }
+    },
+    {
+      "survey_id": "BLOCK-14",
+      "node_type": "building_entrance",
+      "name": "Block 14 (Mittal School of Business)",
+      "coordinates": {
+        "latitude": 31.254822,
+        "longitude": 75.705724
+      },
+      "location_slug": "block-14",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "J-016",
+      "node_type": "junction",
+      "name": "Junction 16",
+      "coordinates": {
+        "latitude": 31.253831,
+        "longitude": 75.704945
+      }
+    },
+    {
+      "survey_id": "J-017",
+      "node_type": "junction",
+      "name": "Junction 17",
+      "coordinates": {
+        "latitude": 31.253816,
+        "longitude": 75.704346
+      }
+    },
+    {
+      "survey_id": "UNIPOLICE",
+      "node_type": "building_entrance",
+      "name": "UniPolice",
+      "coordinates": {
+        "latitude": 31.254482,
+        "longitude": 75.704463
+      },
+      "location_slug": "unipolice",
+      "location_type": "service"
+    },
+    {
+      "survey_id": "J-018",
+      "node_type": "junction",
+      "name": "Junction 18",
+      "coordinates": {
+        "latitude": 31.253851,
+        "longitude": 75.703846
+      }
+    },
+    {
+      "survey_id": "J-019",
+      "node_type": "junction",
+      "name": "Junction 19",
+      "coordinates": {
+        "latitude": 31.255473,
+        "longitude": 75.70385
+      }
+    },
+    {
+      "survey_id": "J-020",
+      "node_type": "junction",
+      "name": "Junction 20",
+      "coordinates": {
+        "latitude": 31.25578,
+        "longitude": 75.703865
+      }
+    },
+    {
+      "survey_id": "J-020.1",
+      "node_type": "junction",
+      "name": "Junction 20.1",
+      "coordinates": {
+        "latitude": 31.255983,
+        "longitude": 75.705445
+      }
+    },
+    {
+      "survey_id": "BLOCK-15",
+      "node_type": "building_entrance",
+      "name": "Block 15 (School of Hotel Management and Tourism)",
+      "coordinates": {
+        "latitude": 31.255642,
+        "longitude": 75.704187
+      },
+      "location_slug": "block-15",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "UNIHOTEL",
+      "node_type": "building_entrance",
+      "name": "UniHotel",
+      "coordinates": {
+        "latitude": 31.255857,
+        "longitude": 75.704965
+      },
+      "location_slug": "unihotel",
+      "location_type": "service"
+    },
+    {
+      "survey_id": "GH-4",
+      "node_type": "building_entrance",
+      "name": "Girls Hostel 4 (GH-4)",
+      "coordinates": {
+        "latitude": 31.2562,
+        "longitude": 75.705302
+      },
+      "location_slug": "gh-4",
+      "location_type": "hostel"
+    },
+    {
+      "survey_id": "GH-3",
+      "node_type": "building_entrance",
+      "name": "Girls Hostel 3 (GH-3)",
+      "coordinates": {
+        "latitude": 31.256069,
+        "longitude": 75.704135
+      },
+      "location_slug": "gh-3",
+      "location_type": "hostel"
+    },
+    {
+      "survey_id": "BLOCK-29",
+      "node_type": "building_entrance",
+      "name": "Block 29",
+      "coordinates": {
+        "latitude": 31.2528333333,
+        "longitude": 75.7041388889
+      },
+      "location_slug": "block-29",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "BLOCK-30",
+      "node_type": "building_entrance",
+      "name": "Block 30",
+      "coordinates": {
+        "latitude": 31.2528055556,
+        "longitude": 75.7049444444
+      },
+      "location_slug": "block-30",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "BLOCK-28",
+      "node_type": "building_entrance",
+      "name": "Block 28",
+      "coordinates": {
+        "latitude": 31.2528611111,
+        "longitude": 75.70375
+      },
+      "location_slug": "block-28",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "BLOCK-27",
+      "node_type": "building_entrance",
+      "name": "Block 27",
+      "coordinates": {
+        "latitude": 31.2528611111,
+        "longitude": 75.7033055556
+      },
+      "location_slug": "block-27",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "BLOCK-26",
+      "node_type": "building_entrance",
+      "name": "Block 26",
+      "coordinates": {
+        "latitude": 31.2528888889,
+        "longitude": 75.7028888889
+      },
+      "location_slug": "block-26",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "BLOCK-25",
+      "node_type": "building_entrance",
+      "name": "Block 25",
+      "coordinates": {
+        "latitude": 31.2529444444,
+        "longitude": 75.7024722222
+      },
+      "location_slug": "block-25",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "J-021.1",
+      "node_type": "junction",
+      "name": "Junction 21.1",
+      "coordinates": {
+        "latitude": 31.255462,
+        "longitude": 75.703333
+      }
+    },
+    {
+      "survey_id": "BLOCK-18",
+      "node_type": "building_entrance",
+      "name": "Block 18 (Physical Education Block)",
+      "coordinates": {
+        "latitude": 31.255334,
+        "longitude": 75.703536
+      },
+      "location_slug": "block-18",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "BLOCK-19",
+      "node_type": "building_entrance",
+      "name": "Block 19 (School of Liberal and Creative Arts)",
+      "coordinates": {
+        "latitude": 31.2553055556,
+        "longitude": 75.7033055556
+      },
+      "location_slug": "block-19",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "J-021",
+      "node_type": "junction",
+      "name": "Junction 21",
+      "coordinates": {
+        "latitude": 31.255487,
+        "longitude": 75.702148
+      }
+    },
+    {
+      "survey_id": "J-022",
+      "node_type": "junction",
+      "name": "Junction 22",
+      "coordinates": {
+        "latitude": 31.255508,
+        "longitude": 75.701302
+      }
+    },
+    {
+      "survey_id": "J-023",
+      "node_type": "junction",
+      "name": "Junction 23",
+      "coordinates": {
+        "latitude": 31.255288,
+        "longitude": 75.701057
+      }
+    },
+    {
+      "survey_id": "J-024",
+      "node_type": "junction",
+      "name": "Junction 24",
+      "coordinates": {
+        "latitude": 31.255005,
+        "longitude": 75.701044
+      }
+    },
+    {
+      "survey_id": "BLOCK-20",
+      "node_type": "building_entrance",
+      "name": "Block 20 (School of Law)",
+      "coordinates": {
+        "latitude": 31.254888,
+        "longitude": 75.701183
+      },
+      "location_slug": "block-20",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "BLOCK-21",
+      "node_type": "building_entrance",
+      "name": "Block 21 (Law)",
+      "coordinates": {
+        "latitude": 31.254816,
+        "longitude": 75.701013
+      },
+      "location_slug": "block-21",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "J-025",
+      "node_type": "gate_entrance",
+      "name": "LPU Law Gate",
+      "coordinates": {
+        "latitude": 31.254879,
+        "longitude": 75.700668
+      },
+      "location_slug": "lpu-law-gate",
+      "location_type": "gate"
+    },
+    {
+      "survey_id": "J-026",
+      "node_type": "junction",
+      "name": "Junction 26",
+      "coordinates": {
+        "latitude": 31.25436,
+        "longitude": 75.700672
+      }
+    },
+    {
+      "survey_id": "J-027",
+      "node_type": "junction",
+      "name": "Junction 27",
+      "coordinates": {
+        "latitude": 31.254324,
+        "longitude": 75.701514
+      }
+    },
+    {
+      "survey_id": "J-028",
+      "node_type": "junction",
+      "name": "Junction 28",
+      "coordinates": {
+        "latitude": 31.253259,
+        "longitude": 75.701509
+      }
+    },
+    {
+      "survey_id": "J-029",
+      "node_type": "junction",
+      "name": "Junction 29",
+      "coordinates": {
+        "latitude": 31.25296,
+        "longitude": 75.702149
+      }
+    },
+    {
+      "survey_id": "J-030",
+      "node_type": "junction",
+      "name": "Junction 30",
+      "coordinates": {
+        "latitude": 31.253812,
+        "longitude": 75.702163
+      }
+    },
+    {
+      "survey_id": "J-031",
+      "node_type": "junction",
+      "name": "Junction 31",
+      "coordinates": {
+        "latitude": 31.254365,
+        "longitude": 75.70215
+      }
+    },
+    {
+      "survey_id": "J-032",
+      "node_type": "junction",
+      "name": "Junction 32",
+      "coordinates": {
+        "latitude": 31.253815,
+        "longitude": 75.702978
+      }
+    },
+    {
+      "survey_id": "LPU-HELIPAD",
+      "node_type": "landmark",
+      "name": "LPU Helipad",
+      "coordinates": {
+        "latitude": 31.254239,
+        "longitude": 75.703006
+      },
+      "location_slug": "lpu-helipad",
+      "location_type": "landmark"
+    },
+    {
+      "survey_id": "J-033",
+      "node_type": "junction",
+      "name": "Junction 33",
+      "coordinates": {
+        "latitude": 31.253788,
+        "longitude": 75.705203
+      }
+    },
+    {
+      "survey_id": "J-034",
+      "node_type": "junction",
+      "name": "Junction 34",
+      "coordinates": {
+        "latitude": 31.252899,
+        "longitude": 75.705185
+      }
+    },
+    {
+      "survey_id": "J-035",
+      "node_type": "junction",
+      "name": "Junction 35",
+      "coordinates": {
+        "latitude": 31.252303,
+        "longitude": 75.705168
+      }
+    },
+    {
+      "survey_id": "J-036",
+      "node_type": "junction",
+      "name": "Junction 36",
+      "coordinates": {
+        "latitude": 31.252152,
+        "longitude": 75.705167
+      }
+    },
+    {
+      "survey_id": "BLOCK-32",
+      "node_type": "building_entrance",
+      "name": "Block 32",
+      "coordinates": {
+        "latitude": 31.252172,
+        "longitude": 75.705021
+      },
+      "location_slug": "block-32",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "BLOCK-33",
+      "node_type": "building_entrance",
+      "name": "Block 33",
+      "coordinates": {
+        "latitude": 31.251823,
+        "longitude": 75.705019
+      },
+      "location_slug": "block-33",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "J-037",
+      "node_type": "junction",
+      "name": "Junction 37",
+      "coordinates": {
+        "latitude": 31.251812,
+        "longitude": 75.705158
+      }
+    },
+    {
+      "survey_id": "J-038",
+      "node_type": "junction",
+      "name": "Junction 38",
+      "coordinates": {
+        "latitude": 31.251476,
+        "longitude": 75.705149
+      }
+    },
+    {
+      "survey_id": "BLOCK-34",
+      "node_type": "building_entrance",
+      "name": "Block 34",
+      "coordinates": {
+        "latitude": 31.251478,
+        "longitude": 75.705019
+      },
+      "location_slug": "block-34",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "J-039",
+      "node_type": "junction",
+      "name": "Junction 39",
+      "coordinates": {
+        "latitude": 31.251371,
+        "longitude": 75.705166
+      }
+    },
+    {
+      "survey_id": "J-040",
+      "node_type": "junction",
+      "name": "Junction 40",
+      "coordinates": {
+        "latitude": 31.250761,
+        "longitude": 75.705158
+      }
+    },
+    {
+      "survey_id": "J-041",
+      "node_type": "junction",
+      "name": "Junction 41",
+      "coordinates": {
+        "latitude": 31.252409,
+        "longitude": 75.702225
+      }
+    },
+    {
+      "survey_id": "BLOCK-28-BACK-GATE",
+      "node_type": "building_entrance",
+      "name": "Block 28 (Back Gate)",
+      "coordinates": {
+        "latitude": 31.252317,
+        "longitude": 75.703724
+      },
+      "location_slug": "block-28-back-gate",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "SDMA",
+      "node_type": "building_entrance",
+      "name": "SDMA (Shanti Devi Mittal Auditorium)",
+      "coordinates": {
+        "latitude": 31.252276,
+        "longitude": 75.7038
+      },
+      "location_slug": "shanti-devi-mittal-auditorium",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "BLOCK-37",
+      "node_type": "building_entrance",
+      "name": "Block 37",
+      "coordinates": {
+        "latitude": 31.252089,
+        "longitude": 75.703657
+      },
+      "location_slug": "block-37",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "J-042",
+      "node_type": "junction",
+      "name": "Junction 42",
+      "coordinates": {
+        "latitude": 31.252312,
+        "longitude": 75.704414
+      }
+    },
+    {
+      "survey_id": "J-043",
+      "node_type": "junction",
+      "name": "Junction 43",
+      "coordinates": {
+        "latitude": 31.252165,
+        "longitude": 75.704424
+      }
+    },
+    {
+      "survey_id": "J-044",
+      "node_type": "junction",
+      "name": "Junction 44",
+      "coordinates": {
+        "latitude": 31.251822,
+        "longitude": 75.704386
+      }
+    },
+    {
+      "survey_id": "BLOCK-36",
+      "node_type": "building_entrance",
+      "name": "Block 36",
+      "coordinates": {
+        "latitude": 31.251596,
+        "longitude": 75.70428
+      },
+      "location_slug": "block-36",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "J-045",
+      "node_type": "junction",
+      "name": "Junction 45",
+      "coordinates": {
+        "latitude": 31.251487,
+        "longitude": 75.704396
+      }
+    },
+    {
+      "survey_id": "J-046",
+      "node_type": "junction",
+      "name": "Junction 46",
+      "coordinates": {
+        "latitude": 31.251111,
+        "longitude": 75.704371
+      }
+    },
+    {
+      "survey_id": "J-047",
+      "node_type": "junction",
+      "name": "Junction 47",
+      "coordinates": {
+        "latitude": 31.251087,
+        "longitude": 75.705065
+      }
+    },
+    {
+      "survey_id": "J-048",
+      "node_type": "junction",
+      "name": "Junction 48",
+      "coordinates": {
+        "latitude": 31.25214,
+        "longitude": 75.70222
+      }
+    },
+    {
+      "survey_id": "APARTMENT-FOOD-COURT",
+      "node_type": "building_entrance",
+      "name": "Apartment Food Court",
+      "coordinates": {
+        "latitude": 31.252156,
+        "longitude": 75.701762
+      },
+      "location_slug": "apartment-food-court",
+      "location_type": "service"
+    },
+    {
+      "survey_id": "J-049",
+      "node_type": "junction",
+      "name": "Junction 49",
+      "coordinates": {
+        "latitude": 31.251434,
+        "longitude": 75.702234
+      }
+    },
+    {
+      "survey_id": "GH-7",
+      "node_type": "building_entrance",
+      "name": "Girls Hostel 7 (GH-7)",
+      "coordinates": {
+        "latitude": 31.251442,
+        "longitude": 75.702369
+      },
+      "location_slug": "gh-7",
+      "location_type": "hostel"
+    },
+    {
+      "survey_id": "J-050",
+      "node_type": "junction",
+      "name": "Junction 50",
+      "coordinates": {
+        "latitude": 31.251422,
+        "longitude": 75.701981
+      }
+    },
+    {
+      "survey_id": "J-051",
+      "node_type": "junction",
+      "name": "Junction 51",
+      "coordinates": {
+        "latitude": 31.251418,
+        "longitude": 75.701668
+      }
+    },
+    {
+      "survey_id": "J-052",
+      "node_type": "junction",
+      "name": "Junction 52",
+      "coordinates": {
+        "latitude": 31.251415,
+        "longitude": 75.701356
+      }
+    },
+    {
+      "survey_id": "J-053",
+      "node_type": "junction",
+      "name": "Junction 53",
+      "coordinates": {
+        "latitude": 31.251399,
+        "longitude": 75.70102
+      }
+    },
+    {
+      "survey_id": "J-054",
+      "node_type": "junction",
+      "name": "Junction 54",
+      "coordinates": {
+        "latitude": 31.251375,
+        "longitude": 75.700652
+      }
+    },
+    {
+      "survey_id": "J-055",
+      "node_type": "junction",
+      "name": "Junction 55",
+      "coordinates": {
+        "latitude": 31.251552,
+        "longitude": 75.700652
+      }
+    },
+    {
+      "survey_id": "BH-1",
+      "node_type": "building_entrance",
+      "name": "Boys Hostel 1 (BH-1)",
+      "coordinates": {
+        "latitude": 31.251466,
+        "longitude": 75.700123
+      },
+      "location_slug": "bh-1",
+      "location_type": "hostel"
+    },
+    {
+      "survey_id": "BH-1-PARKING",
+      "node_type": "building_entrance",
+      "name": "Boys Hostel 1 Parking",
+      "coordinates": {
+        "latitude": 31.25217,
+        "longitude": 75.700326
+      },
+      "location_slug": "bh-1-parking",
+      "location_type": "service"
+    },
+    {
+      "survey_id": "CENTRAL-MESS-2",
+      "node_type": "building_entrance",
+      "name": "Central Mess 2",
+      "coordinates": {
+        "latitude": 31.252139,
+        "longitude": 75.7009
+      },
+      "location_slug": "central-mess-2",
+      "location_type": "service"
+    },
+    {
+      "survey_id": "CENTRAL-MESS-1",
+      "node_type": "building_entrance",
+      "name": "Central Mess 1",
+      "coordinates": {
+        "latitude": 31.252082,
+        "longitude": 75.701047
+      },
+      "location_slug": "central-mess-1",
+      "location_type": "service"
+    },
+    {
+      "survey_id": "J-056",
+      "node_type": "junction",
+      "name": "Junction 56",
+      "coordinates": {
+        "latitude": 31.252,
+        "longitude": 75.700629
+      }
+    },
+    {
+      "survey_id": "J-057",
+      "node_type": "junction",
+      "name": "Junction 57",
+      "coordinates": {
+        "latitude": 31.250789,
+        "longitude": 75.700658
+      }
+    },
+    {
+      "survey_id": "LPU-SWIMMING-POOL",
+      "node_type": "building_entrance",
+      "name": "LPU Swimming Pool",
+      "coordinates": {
+        "latitude": 31.250801,
+        "longitude": 75.700794
+      },
+      "location_slug": "lpu-swimming-pool",
+      "location_type": "landmark"
+    },
+    {
+      "survey_id": "LPU-COLLEGE-GYM",
+      "node_type": "building_entrance",
+      "name": "LPU College Gym",
+      "coordinates": {
+        "latitude": 31.250924,
+        "longitude": 75.700837
+      },
+      "location_slug": "lpu-college-gym",
+      "location_type": "landmark"
+    },
+    {
+      "survey_id": "J-058",
+      "node_type": "junction",
+      "name": "Junction 58",
+      "coordinates": {
+        "latitude": 31.250344,
+        "longitude": 75.700721
+      }
+    },
+    {
+      "survey_id": "J-059",
+      "node_type": "junction",
+      "name": "Junction 59",
+      "coordinates": {
+        "latitude": 31.250337,
+        "longitude": 75.701243
+      }
+    },
+    {
+      "survey_id": "J-060",
+      "node_type": "junction",
+      "name": "Junction 60",
+      "coordinates": {
+        "latitude": 31.250393,
+        "longitude": 75.702282
+      }
+    },
+    {
+      "survey_id": "XL-ARENA",
+      "node_type": "building_entrance",
+      "name": "XL Arena",
+      "coordinates": {
+        "latitude": 31.25017,
+        "longitude": 75.701605
+      },
+      "location_slug": "xl-arena",
+      "location_type": "landmark"
+    },
+    {
+      "survey_id": "J-061",
+      "node_type": "junction",
+      "name": "Junction 61",
+      "coordinates": {
+        "latitude": 31.249612,
+        "longitude": 75.701257
+      }
+    },
+    {
+      "survey_id": "BH-2",
+      "node_type": "building_entrance",
+      "name": "Boys Hostel 2 (BH-2)",
+      "coordinates": {
+        "latitude": 31.249679,
+        "longitude": 75.700833
+      },
+      "location_slug": "bh-2",
+      "location_type": "hostel"
+    },
+    {
+      "survey_id": "J-062",
+      "node_type": "junction",
+      "name": "Junction 62",
+      "coordinates": {
+        "latitude": 31.248947,
+        "longitude": 75.701274
+      }
+    },
+    {
+      "survey_id": "J-062.1",
+      "node_type": "junction",
+      "name": "Junction 62.1",
+      "coordinates": {
+        "latitude": 31.248993,
+        "longitude": 75.700257
+      }
+    },
+    {
+      "survey_id": "BH-3",
+      "node_type": "building_entrance",
+      "name": "Boys Hostel 3 (BH-3)",
+      "coordinates": {
+        "latitude": 31.249673,
+        "longitude": 75.700419
+      },
+      "location_slug": "bh-3",
+      "location_type": "hostel"
+    },
+    {
+      "survey_id": "J-062.2",
+      "node_type": "junction",
+      "name": "Junction 62.2",
+      "coordinates": {
+        "latitude": 31.248993,
+        "longitude": 75.699696
+      }
+    },
+    {
+      "survey_id": "BH-4",
+      "node_type": "building_entrance",
+      "name": "Boys Hostel 4 (BH-4)",
+      "coordinates": {
+        "latitude": 31.248811,
+        "longitude": 75.699524
+      },
+      "location_slug": "bh-4",
+      "location_type": "hostel"
+    },
+    {
+      "survey_id": "J-064",
+      "node_type": "junction",
+      "name": "Junction 64",
+      "coordinates": {
+        "latitude": 31.248965,
+        "longitude": 75.702931
+      }
+    },
+    {
+      "survey_id": "J-065",
+      "node_type": "junction",
+      "name": "Junction 65",
+      "coordinates": {
+        "latitude": 31.248272,
+        "longitude": 75.703116
+      }
+    },
+    {
+      "survey_id": "BH-5",
+      "node_type": "building_entrance",
+      "name": "Boys Hostel 5 (BH-5)",
+      "coordinates": {
+        "latitude": 31.248346,
+        "longitude": 75.703644
+      },
+      "location_slug": "bh-5",
+      "location_type": "hostel"
+    },
+    {
+      "survey_id": "J-066",
+      "node_type": "junction",
+      "name": "Junction 66",
+      "coordinates": {
+        "latitude": 31.248104,
+        "longitude": 75.703148
+      }
+    },
+    {
+      "survey_id": "BH-6",
+      "node_type": "building_entrance",
+      "name": "Boys Hostel 6 (BH-6)",
+      "coordinates": {
+        "latitude": 31.248089,
+        "longitude": 75.703687
+      },
+      "location_slug": "bh-6",
+      "location_type": "hostel"
+    },
+    {
+      "survey_id": "J-067",
+      "node_type": "junction",
+      "name": "Junction 67",
+      "coordinates": {
+        "latitude": 31.247398,
+        "longitude": 75.703154
+      }
+    },
+    {
+      "survey_id": "J-068",
+      "node_type": "junction",
+      "name": "Junction 68",
+      "coordinates": {
+        "latitude": 31.246781,
+        "longitude": 75.703154
+      }
+    },
+    {
+      "survey_id": "BLOCK-55",
+      "node_type": "building_entrance",
+      "name": "Block 55",
+      "coordinates": {
+        "latitude": 31.246865,
+        "longitude": 75.703369
+      },
+      "location_slug": "block-55",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "BLOCK-56",
+      "node_type": "building_entrance",
+      "name": "Block 56",
+      "coordinates": {
+        "latitude": 31.246621,
+        "longitude": 75.703467
+      },
+      "location_slug": "block-56",
+      "location_type": "building"
+    },
+    {
+      "survey_id": "BLOCK-57",
+      "node_type": "building_entrance",
+      "name": "Block 57",
+      "coordinates": {
+        "latitude": 31.246357,
+        "longitude": 75.703376
+      },
+      "location_slug": "block-57",
+      "location_type": "building"
     }
   ],
   "segments": [
@@ -295,7 +1321,7 @@
       "path_type": "footpath",
       "distance_m": 123.0,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-002",
@@ -304,7 +1330,7 @@
       "path_type": "footpath",
       "distance_m": 55.0,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-003",
@@ -313,7 +1339,7 @@
       "path_type": "footpath",
       "distance_m": 79.5,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-004",
@@ -322,7 +1348,7 @@
       "path_type": "footpath",
       "distance_m": 73.3,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-005",
@@ -331,7 +1357,7 @@
       "path_type": "footpath",
       "distance_m": 58.9,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-006",
@@ -340,7 +1366,7 @@
       "path_type": "footpath",
       "distance_m": 94.4,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-007",
@@ -349,7 +1375,7 @@
       "path_type": "footpath",
       "distance_m": 47.7,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-008",
@@ -358,7 +1384,7 @@
       "path_type": "footpath",
       "distance_m": 50.9,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-009",
@@ -367,7 +1393,7 @@
       "path_type": "footpath",
       "distance_m": 53.9,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-010",
@@ -376,7 +1402,7 @@
       "path_type": "footpath",
       "distance_m": 67.7,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-011",
@@ -385,7 +1411,7 @@
       "path_type": "footpath",
       "distance_m": 141.6,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-012",
@@ -394,7 +1420,7 @@
       "path_type": "footpath",
       "distance_m": 90.7,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-013",
@@ -403,7 +1429,7 @@
       "path_type": "footpath",
       "distance_m": 65.3,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-014",
@@ -412,7 +1438,7 @@
       "path_type": "footpath",
       "distance_m": 27.8,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-015",
@@ -421,7 +1447,7 @@
       "path_type": "footpath",
       "distance_m": 66.1,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-016",
@@ -430,7 +1456,7 @@
       "path_type": "footpath",
       "distance_m": 51.4,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-017",
@@ -439,7 +1465,7 @@
       "path_type": "footpath",
       "distance_m": 32.2,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-018",
@@ -448,7 +1474,7 @@
       "path_type": "footpath",
       "distance_m": 45.1,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-019",
@@ -457,7 +1483,7 @@
       "path_type": "footpath",
       "distance_m": 172.2,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-020",
@@ -466,7 +1492,7 @@
       "path_type": "footpath",
       "distance_m": 25.9,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-021",
@@ -475,7 +1501,7 @@
       "path_type": "footpath",
       "distance_m": 22.1,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-022",
@@ -484,7 +1510,7 @@
       "path_type": "footpath",
       "distance_m": 35.8,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-023",
@@ -493,7 +1519,7 @@
       "path_type": "footpath",
       "distance_m": 14.9,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-024",
@@ -502,7 +1528,7 @@
       "path_type": "footpath",
       "distance_m": 37.5,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-025",
@@ -511,7 +1537,7 @@
       "path_type": "footpath",
       "distance_m": 42.3,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-026",
@@ -520,7 +1546,7 @@
       "path_type": "footpath",
       "distance_m": 49.0,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-027",
@@ -529,7 +1555,7 @@
       "path_type": "footpath",
       "distance_m": 219.5,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-028",
@@ -538,7 +1564,7 @@
       "path_type": "footpath",
       "distance_m": 31.5,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
     },
     {
       "survey_id": "P-029",
@@ -547,7 +1573,1033 @@
       "path_type": "footpath",
       "distance_m": 45.1,
       "bidirectional": true,
-      "is_accessible": false
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-030",
+      "from": "J-012",
+      "to": "J-013",
+      "path_type": "footpath",
+      "distance_m": 57.0,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-031",
+      "from": "J-013",
+      "to": "UNI-MALL",
+      "path_type": "footpath",
+      "distance_m": 28.5,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-032",
+      "from": "J-013",
+      "to": "DSW-BLOCK-13",
+      "path_type": "footpath",
+      "distance_m": 45.3,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-033",
+      "from": "J-014",
+      "to": "UNIPOLICE-GATE-2",
+      "path_type": "footpath",
+      "distance_m": 34.1,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-034",
+      "from": "J-014",
+      "to": "J-015",
+      "path_type": "footpath",
+      "distance_m": 53.8,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-035",
+      "from": "J-015",
+      "to": "BLOCK-14",
+      "path_type": "footpath",
+      "distance_m": 29.2,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-036",
+      "from": "J-015",
+      "to": "J-016",
+      "path_type": "footpath",
+      "distance_m": 134.3,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-037",
+      "from": "J-016",
+      "to": "J-017",
+      "path_type": "footpath",
+      "distance_m": 57.0,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-038",
+      "from": "J-017",
+      "to": "UNIPOLICE",
+      "path_type": "footpath",
+      "distance_m": 74.9,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-039",
+      "from": "J-017",
+      "to": "J-018",
+      "path_type": "footpath",
+      "distance_m": 47.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-040",
+      "from": "J-018",
+      "to": "J-019",
+      "path_type": "footpath",
+      "distance_m": 180.4,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-041",
+      "from": "J-019",
+      "to": "J-020",
+      "path_type": "footpath",
+      "distance_m": 34.2,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-042",
+      "from": "J-020",
+      "to": "J-020.1",
+      "path_type": "footpath",
+      "distance_m": 151.9,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-043",
+      "from": "J-020.1",
+      "to": "J-012",
+      "path_type": "footpath",
+      "distance_m": 64.4,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-044",
+      "from": "J-019",
+      "to": "BLOCK-15",
+      "path_type": "footpath",
+      "distance_m": 37.1,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-045",
+      "from": "J-020",
+      "to": "BLOCK-15",
+      "path_type": "footpath",
+      "distance_m": 34.2,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-046",
+      "from": "J-020.1",
+      "to": "UNIHOTEL",
+      "path_type": "footpath",
+      "distance_m": 47.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-047",
+      "from": "J-020.1",
+      "to": "GH-4",
+      "path_type": "footpath",
+      "distance_m": 27.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-048",
+      "from": "J-020",
+      "to": "GH-3",
+      "path_type": "footpath",
+      "distance_m": 41.1,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-049",
+      "from": "J-016",
+      "to": "BLOCK-29",
+      "path_type": "footpath",
+      "distance_m": 134.8,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-050",
+      "from": "BLOCK-29",
+      "to": "BLOCK-30",
+      "path_type": "footpath",
+      "distance_m": 76.6,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-051",
+      "from": "BLOCK-29",
+      "to": "BLOCK-28",
+      "path_type": "footpath",
+      "distance_m": 37.1,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-052",
+      "from": "J-018",
+      "to": "BLOCK-28",
+      "path_type": "footpath",
+      "distance_m": 110.4,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-053",
+      "from": "BLOCK-28",
+      "to": "BLOCK-27",
+      "path_type": "footpath",
+      "distance_m": 42.2,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-054",
+      "from": "BLOCK-27",
+      "to": "BLOCK-26",
+      "path_type": "footpath",
+      "distance_m": 39.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-055",
+      "from": "BLOCK-26",
+      "to": "BLOCK-25",
+      "path_type": "footpath",
+      "distance_m": 40.1,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-056",
+      "from": "J-013",
+      "to": "J-014",
+      "path_type": "footpath",
+      "distance_m": 35.2,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-057",
+      "from": "J-019",
+      "to": "J-021.1",
+      "path_type": "footpath",
+      "distance_m": 49.2,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-058",
+      "from": "J-021.1",
+      "to": "BLOCK-18",
+      "path_type": "footpath",
+      "distance_m": 24.0,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-059",
+      "from": "J-021.1",
+      "to": "BLOCK-19",
+      "path_type": "footpath",
+      "distance_m": 17.6,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-060",
+      "from": "J-021.1",
+      "to": "J-021",
+      "path_type": "footpath",
+      "distance_m": 112.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-061",
+      "from": "J-021",
+      "to": "J-022",
+      "path_type": "footpath",
+      "distance_m": 80.5,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-062",
+      "from": "J-022",
+      "to": "J-023",
+      "path_type": "footpath",
+      "distance_m": 33.8,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-063",
+      "from": "J-023",
+      "to": "J-024",
+      "path_type": "footpath",
+      "distance_m": 31.5,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-064",
+      "from": "J-024",
+      "to": "BLOCK-20",
+      "path_type": "footpath",
+      "distance_m": 18.5,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-065",
+      "from": "J-024",
+      "to": "BLOCK-21",
+      "path_type": "footpath",
+      "distance_m": 21.2,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-066",
+      "from": "BLOCK-20",
+      "to": "BLOCK-21",
+      "path_type": "footpath",
+      "distance_m": 18.0,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-067",
+      "from": "J-024",
+      "to": "J-025",
+      "path_type": "footpath",
+      "distance_m": 38.4,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-068",
+      "from": "J-025",
+      "to": "J-026",
+      "path_type": "footpath",
+      "distance_m": 57.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-069",
+      "from": "J-026",
+      "to": "J-027",
+      "path_type": "footpath",
+      "distance_m": 80.1,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-070",
+      "from": "J-027",
+      "to": "J-028",
+      "path_type": "footpath",
+      "distance_m": 118.4,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-071",
+      "from": "J-028",
+      "to": "J-029",
+      "path_type": "footpath",
+      "distance_m": 69.3,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-072",
+      "from": "J-029",
+      "to": "BLOCK-25",
+      "path_type": "footpath",
+      "distance_m": 30.8,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-073",
+      "from": "J-029",
+      "to": "J-030",
+      "path_type": "footpath",
+      "distance_m": 94.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-074",
+      "from": "J-030",
+      "to": "J-031",
+      "path_type": "footpath",
+      "distance_m": 61.5,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-075",
+      "from": "J-027",
+      "to": "J-031",
+      "path_type": "footpath",
+      "distance_m": 60.6,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-076",
+      "from": "J-021",
+      "to": "J-031",
+      "path_type": "footpath",
+      "distance_m": 124.8,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-077",
+      "from": "J-031",
+      "to": "J-032",
+      "path_type": "footpath",
+      "distance_m": 99.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-078",
+      "from": "J-032",
+      "to": "LPU-HELIPAD",
+      "path_type": "footpath",
+      "distance_m": 47.2,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-079",
+      "from": "J-032",
+      "to": "J-018",
+      "path_type": "footpath",
+      "distance_m": 82.6,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-080",
+      "from": "J-016",
+      "to": "J-033",
+      "path_type": "footpath",
+      "distance_m": 25.0,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-081",
+      "from": "J-033",
+      "to": "J-034",
+      "path_type": "footpath",
+      "distance_m": 98.9,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-082",
+      "from": "J-034",
+      "to": "J-035",
+      "path_type": "footpath",
+      "distance_m": 66.3,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-083",
+      "from": "J-035",
+      "to": "J-036",
+      "path_type": "footpath",
+      "distance_m": 16.8,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-084",
+      "from": "J-036",
+      "to": "BLOCK-32",
+      "path_type": "footpath",
+      "distance_m": 14.1,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-085",
+      "from": "J-037",
+      "to": "BLOCK-33",
+      "path_type": "footpath",
+      "distance_m": 13.3,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-086",
+      "from": "J-036",
+      "to": "J-037",
+      "path_type": "footpath",
+      "distance_m": 37.8,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-087",
+      "from": "J-037",
+      "to": "J-038",
+      "path_type": "footpath",
+      "distance_m": 37.4,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-088",
+      "from": "BLOCK-34",
+      "to": "J-038",
+      "path_type": "footpath",
+      "distance_m": 12.4,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-089",
+      "from": "J-038",
+      "to": "J-039",
+      "path_type": "footpath",
+      "distance_m": 11.8,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-090",
+      "from": "J-039",
+      "to": "J-040",
+      "path_type": "footpath",
+      "distance_m": 67.8,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-091",
+      "from": "J-029",
+      "to": "J-041",
+      "path_type": "footpath",
+      "distance_m": 61.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-092",
+      "from": "J-041",
+      "to": "BLOCK-28-BACK-GATE",
+      "path_type": "footpath",
+      "distance_m": 142.9,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-093",
+      "from": "BLOCK-28-BACK-GATE",
+      "to": "SDMA",
+      "path_type": "footpath",
+      "distance_m": 8.5,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-094",
+      "from": "BLOCK-28-BACK-GATE",
+      "to": "BLOCK-37",
+      "path_type": "footpath",
+      "distance_m": 26.1,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-095",
+      "from": "J-042",
+      "to": "BLOCK-28-BACK-GATE",
+      "path_type": "footpath",
+      "distance_m": 65.6,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-096",
+      "from": "J-042",
+      "to": "J-043",
+      "path_type": "footpath",
+      "distance_m": 16.4,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-097",
+      "from": "J-043",
+      "to": "J-044",
+      "path_type": "footpath",
+      "distance_m": 38.3,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-098",
+      "from": "J-044",
+      "to": "BLOCK-36",
+      "path_type": "footpath",
+      "distance_m": 27.1,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-099",
+      "from": "J-044",
+      "to": "J-045",
+      "path_type": "footpath",
+      "distance_m": 37.3,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-100",
+      "from": "J-046",
+      "to": "J-045",
+      "path_type": "footpath",
+      "distance_m": 41.9,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-101",
+      "from": "J-047",
+      "to": "J-046",
+      "path_type": "footpath",
+      "distance_m": 66.0,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-102",
+      "from": "J-039",
+      "to": "J-047",
+      "path_type": "footpath",
+      "distance_m": 33.0,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-103",
+      "from": "J-047",
+      "to": "J-040",
+      "path_type": "footpath",
+      "distance_m": 37.3,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-116",
+      "from": "J-041",
+      "to": "J-048",
+      "path_type": "footpath",
+      "distance_m": 29.9,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-117",
+      "from": "J-048",
+      "to": "APARTMENT-FOOD-COURT",
+      "path_type": "footpath",
+      "distance_m": 43.6,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-118",
+      "from": "J-048",
+      "to": "J-049",
+      "path_type": "footpath",
+      "distance_m": 78.5,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-119",
+      "from": "J-049",
+      "to": "GH-7",
+      "path_type": "footpath",
+      "distance_m": 12.9,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-120",
+      "from": "J-049",
+      "to": "J-050",
+      "path_type": "footpath",
+      "distance_m": 24.1,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-121",
+      "from": "J-050",
+      "to": "J-051",
+      "path_type": "footpath",
+      "distance_m": 29.8,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-122",
+      "from": "J-051",
+      "to": "J-052",
+      "path_type": "footpath",
+      "distance_m": 29.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-123",
+      "from": "J-052",
+      "to": "J-053",
+      "path_type": "footpath",
+      "distance_m": 32.0,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-124",
+      "from": "J-053",
+      "to": "J-054",
+      "path_type": "footpath",
+      "distance_m": 35.1,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-125",
+      "from": "J-054",
+      "to": "J-055",
+      "path_type": "footpath",
+      "distance_m": 19.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-126",
+      "from": "J-055",
+      "to": "BH-1",
+      "path_type": "footpath",
+      "distance_m": 51.2,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-127",
+      "from": "J-055",
+      "to": "J-056",
+      "path_type": "footpath",
+      "distance_m": 49.9,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-128",
+      "from": "J-056",
+      "to": "BH-1-PARKING",
+      "path_type": "footpath",
+      "distance_m": 34.5,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-129",
+      "from": "J-056",
+      "to": "CENTRAL-MESS-2",
+      "path_type": "footpath",
+      "distance_m": 30.0,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-130",
+      "from": "CENTRAL-MESS-2",
+      "to": "CENTRAL-MESS-1",
+      "path_type": "footpath",
+      "distance_m": 15.3,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-131",
+      "from": "J-056",
+      "to": "J-057",
+      "path_type": "footpath",
+      "distance_m": 134.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-132",
+      "from": "J-057",
+      "to": "LPU-SWIMMING-POOL",
+      "path_type": "footpath",
+      "distance_m": 13.0,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-133",
+      "from": "J-057",
+      "to": "LPU-COLLEGE-GYM",
+      "path_type": "footpath",
+      "distance_m": 22.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-134",
+      "from": "J-057",
+      "to": "J-058",
+      "path_type": "footpath",
+      "distance_m": 49.8,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-135",
+      "from": "J-058",
+      "to": "J-059",
+      "path_type": "footpath",
+      "distance_m": 49.6,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-136",
+      "from": "J-059",
+      "to": "J-060",
+      "path_type": "footpath",
+      "distance_m": 99.0,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-137",
+      "from": "J-059",
+      "to": "XL-ARENA",
+      "path_type": "footpath",
+      "distance_m": 39.1,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-138",
+      "from": "J-059",
+      "to": "J-061",
+      "path_type": "footpath",
+      "distance_m": 80.6,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-139",
+      "from": "J-061",
+      "to": "BH-2",
+      "path_type": "footpath",
+      "distance_m": 41.0,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-140",
+      "from": "J-049",
+      "to": "J-060",
+      "path_type": "footpath",
+      "distance_m": 115.8,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-141",
+      "from": "J-062",
+      "to": "J-062.1",
+      "path_type": "footpath",
+      "distance_m": 96.8,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-142",
+      "from": "J-062.1",
+      "to": "BH-3",
+      "path_type": "footpath",
+      "distance_m": 77.2,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-143",
+      "from": "J-062.1",
+      "to": "J-062.2",
+      "path_type": "footpath",
+      "distance_m": 53.3,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-144",
+      "from": "J-062.2",
+      "to": "BH-4",
+      "path_type": "footpath",
+      "distance_m": 26.0,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-145",
+      "from": "J-062",
+      "to": "J-064",
+      "path_type": "footpath",
+      "distance_m": 157.5,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-146",
+      "from": "J-064",
+      "to": "J-065",
+      "path_type": "footpath",
+      "distance_m": 79.0,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-147",
+      "from": "J-065",
+      "to": "BH-5",
+      "path_type": "footpath",
+      "distance_m": 50.9,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-148",
+      "from": "J-065",
+      "to": "J-066",
+      "path_type": "footpath",
+      "distance_m": 18.9,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-149",
+      "from": "J-066",
+      "to": "BH-6",
+      "path_type": "footpath",
+      "distance_m": 51.3,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-150",
+      "from": "J-066",
+      "to": "J-067",
+      "path_type": "footpath",
+      "distance_m": 78.5,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-151",
+      "from": "J-067",
+      "to": "J-068",
+      "path_type": "footpath",
+      "distance_m": 68.6,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-152",
+      "from": "J-068",
+      "to": "BLOCK-55",
+      "path_type": "footpath",
+      "distance_m": 22.5,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-153",
+      "from": "J-068",
+      "to": "BLOCK-56",
+      "path_type": "footpath",
+      "distance_m": 34.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-154",
+      "from": "J-068",
+      "to": "BLOCK-57",
+      "path_type": "footpath",
+      "distance_m": 51.7,
+      "bidirectional": true,
+      "is_accessible": true
+    },
+    {
+      "survey_id": "P-155",
+      "from": "J-061",
+      "to": "J-062",
+      "path_type": "footpath",
+      "distance_m": 74.0,
+      "bidirectional": true,
+      "is_accessible": true
     }
   ],
   "coordinate_order": "latitude_longitude_named_fields",

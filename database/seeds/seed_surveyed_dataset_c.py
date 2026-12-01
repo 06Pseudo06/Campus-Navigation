@@ -1,7 +1,7 @@
 """Canonical SQLAlchemy Seeder for LPU Verified Route Graph (Dataset C).
 
-Adopts complete Dataset C (27 nodes, 29 segments, 15 locations) using the existing
-SQLAlchemy models (Location, Node, Edge) and database architecture.
+Loads the complete verified Dataset C survey using the existing SQLAlchemy
+models (Location, Node, Edge) and database architecture.
 
 Supported Databases:
 - SQLite (local development and test fixtures)
@@ -101,14 +101,24 @@ def load_and_validate_survey(survey_path: Path) -> dict[str, Any]:
     nodes = data.get("nodes", [])
     segments = data.get("segments", [])
 
-    if len(nodes) != 27:
-        raise ValueError(f"Dataset C must contain exactly 27 nodes; found {len(nodes)}.")
-    if len(segments) != 29:
-        raise ValueError(f"Dataset C must contain exactly 29 segments; found {len(segments)}.")
+    if not nodes or not segments:
+        raise ValueError("Dataset C must contain nodes and path segments.")
 
     node_ids = {n["survey_id"] for n in nodes}
-    if len(node_ids) != 27:
+    if len(node_ids) != len(nodes):
         raise ValueError("Dataset C node survey IDs must be unique.")
+    segment_ids = {segment.get("survey_id") for segment in segments}
+    if len(segment_ids) != len(segments):
+        raise ValueError("Dataset C segment survey IDs must be unique.")
+    location_slugs = [node["location_slug"] for node in nodes if node.get("location_slug")]
+    if len(location_slugs) != len(set(location_slugs)):
+        raise ValueError("Dataset C location slugs must be unique.")
+
+    for node in nodes:
+        lat = float(node["coordinates"]["latitude"])
+        lng = float(node["coordinates"]["longitude"])
+        if not -90 <= lat <= 90 or not -180 <= lng <= 180:
+            raise ValueError(f"Node {node['survey_id']} has invalid coordinates.")
 
     for segment in segments:
         seg_id = segment.get("survey_id")
@@ -349,13 +359,13 @@ def seed_dataset_c(
     stats = SeedStats()
     survey_nodes: dict[str, uuid.UUID] = {}
 
-    # Phase 1: Locations (15 destinations)
+    # Phase 1: Locations (named destinations)
     for node_data in survey_data["nodes"]:
         loc_id = upsert_location(db, node_data, stats)
         # Flush to make location available for foreign key constraints if needed
         db.flush()
 
-    # Phase 2: Nodes (27 waypoints: 12 junctions + 15 destinations)
+    # Phase 2: Nodes (junctions and named destinations)
     for node_data in survey_data["nodes"]:
         loc_id = None
         if node_data.get("location_slug"):
@@ -364,7 +374,7 @@ def seed_dataset_c(
         survey_nodes[node_data["survey_id"]] = node_id
         db.flush()
 
-    # Phase 3: Edges (29 bidirectional segments)
+    # Phase 3: Bidirectional path segments
     for seg_data in survey_data["segments"]:
         upsert_edge(db, seg_data, survey_nodes, stats)
         db.flush()
